@@ -1,0 +1,50 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: serif;
+}
+input {
+    border: unset;
+    background-color: #c0c3c5;
+    padding: 0.6em;
+}
+button {
+    cursor: pointer;
+}
+.auto-complete-list li {
+    border: 0.2em solid #e9e9e9;
+    border-top: unset;
+}
+.auto-complete-list li:hover {
+    background-color: #f7f7f7;
+    transition: all 0.1s ease-in-out;
+}
+.btn-submit {
+    border: unset;
+    background-color: #2a6da8;
+    padding: 0.5em;
+    color: #fff;
+    font-size: 1em;
+    border-radius: 0.3em;
+}
+.autocomplete-wrapper {
+    display: inline-block;
+    position: relative;
+}
+.auto-complete-list {
+    list-style: none;
+    padding: unset;
+    margin: unset;
+    position: absolute;
+    width: 100%;
+}
+.auto-complete-list button {
+    border: unset;
+    background: unset;
+    display: block;
+    width: 100%;
+    text-align: left;
+    padding: 0.5em;
+}
